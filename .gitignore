@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual envs
+.venv/
+.env/
+
+# Outputs
+radar_sim/output/
+radar_sim/logs/
+radar_sim/.cache/
+
+# Data & large assets (keep out of git unless tracked with LFS)
+radar_sim/data/
+radar_sim/models/
+radar_sim/assets/
